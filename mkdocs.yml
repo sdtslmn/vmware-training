@@ -139,6 +139,8 @@ nav:
       - Administrator checklist: exam-prep/admin-checklist.md
       - Architect checklist: exam-prep/architect-checklist.md
       - Self-check questions: exam-prep/self-check.md
+      - Sample exam: exam-prep/sample-exam.md
+      - Sample exam answers: exam-prep/sample-exam-answers.md
       - Exam day: exam-prep/exam-day.md
   - Script library: scripts/index.md
   - Resources: resources.md

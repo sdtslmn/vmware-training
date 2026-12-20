@@ -20,7 +20,8 @@ If you are new, start with the administrator exam. The architect exam assumes th
 2. [Administrator checklist](admin-checklist.md): skills to prove in your lab, mapped to this guide
 3. [Architect checklist](architect-checklist.md): design skills mapped to the pro pages
 4. [Self-check questions](self-check.md): original practice questions with answers and reasons
-5. [Exam day](exam-day.md): booking, time use, and how to read questions
+5. [Sample exam](sample-exam.md): 30 original questions in 60 minutes, with an [answer key](sample-exam-answers.md)
+6. [Exam day](exam-day.md): booking, time use, and how to read questions
 
 ## The method in one paragraph
 

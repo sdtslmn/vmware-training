@@ -1,9 +1,9 @@
-site_name: VMware Beginners Guide
-site_description: A free beginner guide to VMware vSphere, PowerCLI, vSAN and NSX, with scripts.
+site_name: "VMware Training: Beginner to Pro"
+site_description: "Free VMware training from beginner to pro: vSphere, PowerCLI, vSAN, NSX, design and operations, with scripts."
 site_author: Sedat Salman
-site_url: https://sdtslmn.github.io/vmware-beginners/
-repo_url: https://github.com/sdtslmn/vmware-beginners
-repo_name: sdtslmn/vmware-beginners
+site_url: https://sdtslmn.github.io/vmware-training/
+repo_url: https://github.com/sdtslmn/vmware-training
+repo_name: sdtslmn/vmware-training
 edit_uri: edit/main/docs/
 
 theme:
@@ -61,6 +61,8 @@ nav:
       - Build a home lab: start/lab-setup.md
       - Screenshots and images: start/screenshots.md
       - Figures: start/screenshot-sets.md
+      - Learning paths: start/paths.md
+      - Certification pointers: start/certification.md
       - Glossary: start/glossary.md
   - Concepts:
       - What virtualization is: concepts/virtualization.md
@@ -78,6 +80,30 @@ nav:
       - Patching and upgrades: vsphere/patching-upgrades.md
       - Backup and recovery basics: vsphere/backup-basics.md
       - Troubleshooting basics: vsphere/troubleshooting.md
+  - Level 2, Intermediate:
+      - Resource pools and shares: intermediate/resource-pools.md
+      - DRS in depth: intermediate/drs-rules.md
+      - HA and admission control: intermediate/ha-admission-control.md
+      - Distributed switches: intermediate/distributed-switches.md
+      - Storage policies: intermediate/storage-policies.md
+      - Content libraries: intermediate/content-libraries.md
+      - Lifecycle and host profiles: intermediate/lifecycle-host-profiles.md
+      - VM hardware in depth: intermediate/vm-hardware.md
+      - Monitoring, alarms and logs: intermediate/monitoring-logs.md
+      - Performance basics: intermediate/performance.md
+      - Security hardening: intermediate/security-hardening.md
+      - vCenter backup: intermediate/vcenter-backup.md
+  - Level 3, Pro:
+      - Design method: pro/design-method.md
+      - Sizing: pro/sizing.md
+      - vSAN in depth: pro/vsan-advanced.md
+      - NSX in depth: pro/nsx-advanced.md
+      - Disaster recovery design: pro/disaster-recovery.md
+      - Upgrade planning: pro/upgrade-planning.md
+      - VCF overview: pro/vcf-overview.md
+      - Troubleshooting deep dive: pro/troubleshooting-deep-dive.md
+      - Operations runbooks: pro/runbooks.md
+      - Automation architecture: pro/automation-architecture.md
   - PowerCLI management:
       - Install and connect: powercli/01-install-connect.md
       - Read the inventory: powercli/02-inventory.md
@@ -89,6 +115,17 @@ nav:
       - Credentials and security: powercli/08-credentials-security.md
       - Scheduling and error handling: powercli/09-scheduling.md
       - Troubleshooting: powercli/10-troubleshooting.md
+      - Pipeline and filtering: powercli/11-pipeline-filtering.md
+      - Error handling and logging: powercli/12-error-handling-logging.md
+      - Get-View and the API: powercli/13-get-view.md
+      - Guest operations: powercli/14-guest-operations.md
+      - Tags and custom attributes: powercli/15-tags-custom-attributes.md
+      - Distributed switch cmdlets: powercli/16-distributed-switch-cmdlets.md
+      - Storage policy and vSAN cmdlets: powercli/17-storage-policy-vsan-cmdlets.md
+      - REST API: powercli/18-rest-api.md
+      - Modules, tests and CI: powercli/19-modules-tests.md
+      - HTML reports and e-mail: powercli/20-reports-html-email.md
+      - Capstone labs: powercli/21-capstone-labs.md
       - Cheat sheet: powercli/cheatsheet.md
   - vSAN and NSX:
       - vSAN basics: vsan/basics.md

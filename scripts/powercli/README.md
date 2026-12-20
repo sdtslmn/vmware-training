@@ -1,6 +1,6 @@
 # PowerCLI scripts
 
-Scripts for the guide at `docs/scripts/index.md`. Read that page first.
+38 scripts for the training site, listed with descriptions in `docs/scripts/index.md`. Read that page first.
 
 Requirements: PowerShell 7 and `Install-Module VCF.PowerCLI -Scope CurrentUser`. VCF.PowerCLI is the current name of PowerCLI. The old `VMware.PowerCLI` module is deprecated, and installing both can cause conflicts.
 

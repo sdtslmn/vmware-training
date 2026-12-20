@@ -11,7 +11,9 @@ Ready-to-run PowerCLI scripts for the tasks in the guide. They live in the `scri
 - Reports write to a folder you choose with `-OutputPath`. They do not change vCenter.
 
 !!! note "Tested status"
-    These scripts have not been run against a live vCenter yet, and they have not been through an automated PowerShell syntax check. Run each one in your lab first, starting with `-WhatIf`, and open an issue if something does not behave as described. Treat the first release as a draft.
+    These scripts have not been run against a live vCenter yet, and they have not been through an automated PowerShell syntax check. Run each one in your lab first, starting with `-WhatIf`, and open an issue if something does not behave as described. Treat the library as a draft. A good first step is `Invoke-ScriptAnalyzer`, see [PowerCLI 19](../powercli/19-modules-tests.md).
+
+There are 38 scripts. Each one has comment-based help, so `Get-Help .\ScriptName.ps1 -Full` shows its parameters and an example.
 
 ## Reports (read only)
 
@@ -25,6 +27,22 @@ Ready-to-run PowerCLI scripts for the tasks in the guide. They live in the `scri
 | `Get-VMHygieneReport.ps1` | VMs with a connected CD, old snapshots, Tools problems, or powered off for long |
 | `Get-VMPerformanceSummary.ps1` | Average and peak CPU and memory per VM over N days |
 | `Export-VCenterPermissions.ps1` | Who has which role on which object |
+| `Get-VMNetworkReport.ps1` | Every VM network adapter with network, MAC and guest IP |
+| `Get-VMDiskReport.ps1` | Every virtual disk with size, format and file |
+| `Get-ClusterCapacityReport.ps1` | Cluster CPU, memory, vCPU per core, HA and DRS state |
+| `Get-HostNetworkReport.ps1` | VMkernel adapters and the services on each |
+| `Get-VMTagReport.ps1` | All tag assignments |
+| `Get-VCenterEventReport.ps1` | Recent events, filtered by type |
+| `Get-AlarmReport.ps1` | Triggered alarms on hosts, clusters, datastores and VMs |
+| `Get-DatastoreVMFootprint.ps1` | Space used per VM on each datastore |
+| `Get-HostSecurityReport.ps1` | SSH, shell, NTP, lockdown and syslog per host |
+| `Get-VCenterSessionReport.ps1` | Open vCenter sessions, with user, address and idle time |
+| `Get-ResourcePoolReport.ps1` | Resource pools with shares, reservations and limits |
+| `Get-DrsRuleReport.ps1` | DRS rules and the VMs they cover |
+| `Get-HostOvercommitReport.ps1` | vCPU and memory allocated against host capacity |
+| `Get-LicenseReport.ps1` | Licences with usage and expiry, keys masked |
+| `Export-VMConfigToJson.ps1` | One JSON file per VM with the key settings, for reference or rebuild |
+| `Invoke-WeeklyHealthCheck.ps1` | Runs five reports and writes one HTML page, optional e-mail |
 
 ## Changes (use `-WhatIf` first)
 
@@ -34,6 +52,16 @@ Ready-to-run PowerCLI scripts for the tasks in the guide. They live in the `scri
 | `New-VMFromTemplate.ps1` | Deploy one or many VMs from a template using a CSV |
 | `Set-HostNtp.ps1` | Set NTP servers and start the NTP service on every host in a cluster |
 | `Backup-HostConfig.ps1` | Save each host's configuration bundle to a folder |
+| `Set-VMResources.ps1` | Change vCPU and memory on powered-off VMs |
+| `Move-VMStorage.ps1` | Storage vMotion with a free-space reserve check |
+| `Set-HostMaintenance.ps1` | Enter or exit maintenance mode, with the vSAN data mode |
+| `Set-VMNetworkBulk.ps1` | Move VM adapters to another port group from a CSV |
+| `Add-VMTagBulk.ps1` | Assign a tag to many VMs |
+| `New-VMSnapshotBulk.ps1` | Snapshot a list of VMs before a change |
+| `New-AntiAffinityRule.ps1` | Create a DRS anti-affinity rule |
+| `Set-HostSyslog.ps1` | Set the syslog target and open the firewall rule |
+| `Set-VMToolsUpgradePolicy.ps1` | Upgrade VMware Tools at the next power cycle |
+| `Register-ReportTask.ps1` | Create a Windows scheduled task for a script |
 
 ## How the scripts are built
 

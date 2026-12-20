@@ -1,8 +1,8 @@
-# VMware Beginners Guide
+# VMware Training: Beginner to Pro
 
-A free, step-by-step guide to VMware for people who are new to it. It covers the core ideas, vSphere day-to-day tasks, PowerCLI management with PowerShell, and first steps with vSAN and NSX. Every PowerCLI guide comes with scripts you can run against your own lab.
+Free training material for VMware vSphere, from first steps to pro-level design and automation. It covers core ideas, day-to-day administration, intermediate operations, design, sizing, disaster recovery and upgrades, PowerCLI from basics to REST and testing, and vSAN and NSX. 38 PowerCLI scripts come with it, for you to run and change in your own lab.
 
-Site: https://sdtslmn.github.io/vmware-beginners/ (after you enable GitHub Pages, see below)
+Site: https://sdtslmn.github.io/vmware-training/
 
 ## What is inside
 
@@ -12,7 +12,15 @@ Site: https://sdtslmn.github.io/vmware-beginners/ (after you enable GitHub Pages
 | `scripts/powercli/` | PowerShell and PowerCLI scripts that go with the guides |
 | `.github/workflows/` | Builds and publishes the site to GitHub Pages on every push to `main` |
 
-## Guide parts
+## Levels
+
+1. **Beginner**: start pages, concepts, vSphere basics, PowerCLI 01 to 10, vSAN and NSX basics
+2. **Intermediate**: resource pools, DRS and HA in depth, distributed switches, storage policies, content libraries, lifecycle, monitoring, performance, security, vCenter backup
+3. **Pro**: design method, sizing, vSAN and NSX in depth, DR design, upgrades, VCF overview, deep troubleshooting, runbooks, automation architecture, PowerCLI 11 to 21 with capstone labs
+
+See `docs/start/paths.md`.
+
+## Guide parts (beginner list)
 
 1. **Start here**: how to use the guide, build a home lab, glossary
 2. **Concepts**: virtualization and vSphere architecture

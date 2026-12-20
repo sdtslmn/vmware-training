@@ -2,6 +2,8 @@
 
 Certifications are a goal to work toward, not a replacement for lab time. VMware certification names and exam codes changed after the Broadcom move, so check the official list before you book.
 
+The full preparation section is under [Exam preparation](../exam-prep/index.md): a study plan, checklists for both exams, self-check questions and exam-day tips.
+
 ## Where to look
 
 - The VMware certification pages on the Broadcom site and the Broadcom Education pages list current exams, prerequisites and training.

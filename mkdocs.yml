@@ -133,5 +133,12 @@ nav:
   - vSAN and NSX:
       - vSAN basics: vsan/basics.md
       - NSX basics: nsx/basics.md
+  - Exam preparation:
+      - Overview: exam-prep/index.md
+      - Study plan: exam-prep/study-plan.md
+      - Administrator checklist: exam-prep/admin-checklist.md
+      - Architect checklist: exam-prep/architect-checklist.md
+      - Self-check questions: exam-prep/self-check.md
+      - Exam day: exam-prep/exam-day.md
   - Script library: scripts/index.md
   - Resources: resources.md

@@ -55,4 +55,4 @@ Plan on a few evenings per level if you already work with servers, and longer if
 
 ## Next
 
-[Certification pointers](certification.md)
+[Certification pointers](certification.md) and [Exam preparation](../exam-prep/index.md)

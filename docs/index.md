@@ -20,6 +20,12 @@ Not sure where to begin? Read [Learning paths](start/paths.md).
 
     [:octicons-arrow-right-24: Intermediate](intermediate/resource-pools.md) · [:octicons-arrow-right-24: Pro](pro/design-method.md)
 
+- **Exam preparation**
+
+    Study plan, checklists and self-check questions for the VCP exams.
+
+    [:octicons-arrow-right-24: Exam prep](exam-prep/index.md)
+
 - **Concepts**
 
     What virtualization is and how the vSphere pieces fit together.

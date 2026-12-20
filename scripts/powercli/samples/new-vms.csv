@@ -1,0 +1,3 @@
+Name,Template,Host,Datastore,Network,NumCpu,MemoryGB,Folder,CustomizationSpec
+web03,tpl-ubuntu-2204,esx01.lab.local,nfs01,VM-Servers,2,4,Web VMs,linux-lab
+web04,tpl-ubuntu-2204,esx02.lab.local,nfs01,VM-Servers,2,4,Web VMs,linux-lab

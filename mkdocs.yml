@@ -1,0 +1,96 @@
+site_name: VMware Beginners Guide
+site_description: A free beginner guide to VMware vSphere, PowerCLI, vSAN and NSX, with scripts.
+site_author: Sedat Salman
+site_url: https://sdtslmn.github.io/vmware-beginners/
+repo_url: https://github.com/sdtslmn/vmware-beginners
+repo_name: sdtslmn/vmware-beginners
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Start here:
+      - How to use this guide: start/how-to-use.md
+      - Build a home lab: start/lab-setup.md
+      - Screenshots and images: start/screenshots.md
+      - Glossary: start/glossary.md
+  - Concepts:
+      - What virtualization is: concepts/virtualization.md
+      - vSphere architecture: concepts/vsphere-architecture.md
+  - vSphere basics:
+      - Install ESXi: vsphere/install-esxi.md
+      - Deploy vCenter Server: vsphere/deploy-vcenter.md
+      - Virtual networking: vsphere/networking.md
+      - Storage and datastores: vsphere/storage.md
+      - Create a virtual machine: vsphere/create-vm.md
+      - Templates and clones: vsphere/templates-clones.md
+      - Snapshots: vsphere/snapshots.md
+      - vMotion, DRS and HA: vsphere/vmotion-drs-ha.md
+      - Users, roles and permissions: vsphere/permissions.md
+      - Patching and upgrades: vsphere/patching-upgrades.md
+      - Backup and recovery basics: vsphere/backup-basics.md
+      - Troubleshooting basics: vsphere/troubleshooting.md
+  - PowerCLI management:
+      - Install and connect: powercli/01-install-connect.md
+      - Read the inventory: powercli/02-inventory.md
+      - VM lifecycle: powercli/03-vm-lifecycle.md
+      - Hosts and clusters: powercli/04-hosts-clusters.md
+      - Storage and network: powercli/05-storage-network.md
+      - Snapshots and templates: powercli/06-snapshots-templates.md
+      - Reports: powercli/07-reporting.md
+      - Credentials and security: powercli/08-credentials-security.md
+      - Scheduling and error handling: powercli/09-scheduling.md
+      - Troubleshooting: powercli/10-troubleshooting.md
+      - Cheat sheet: powercli/cheatsheet.md
+  - vSAN and NSX:
+      - vSAN basics: vsan/basics.md
+      - NSX basics: nsx/basics.md
+  - Script library: scripts/index.md
+  - Resources: resources.md

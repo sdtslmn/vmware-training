@@ -1,0 +1,10 @@
+site/
+.cache/
+__pycache__/
+*.log
+*.credential
+# generated reports
+vm-inventory-*.csv
+datastores-*.csv
+host-health-*.csv
+permissions-*.csv

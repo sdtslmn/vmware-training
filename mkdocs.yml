@@ -60,6 +60,7 @@ nav:
       - How to use this guide: start/how-to-use.md
       - Build a home lab: start/lab-setup.md
       - Screenshots and images: start/screenshots.md
+      - Figures: start/screenshot-sets.md
       - Glossary: start/glossary.md
   - Concepts:
       - What virtualization is: concepts/virtualization.md

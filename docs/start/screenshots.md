@@ -7,6 +7,7 @@ This project does not copy screenshots or figures from Broadcom or VMware docume
 Instead:
 
 - Concepts and flows are drawn as diagrams in Mermaid, inside the page source.
+- Wizard screens are shown as schematic figures drawn for this guide, listed on the [Figures](screenshot-sets.md) page.
 - Each task page links to the official Broadcom page that shows the real screens.
 
 ## Adding your own screenshots

@@ -54,6 +54,31 @@ New-Datastore -Nfs -VMHost (Get-VMHost esx01.lab.local) -Name 'nfs01' -NfsHost 1
 
 The datastore appears on every host that should see it, with free space shown.
 
+## What the screens look like
+
+These figures are schematic drawings made for this guide. They show the fields and values that matter, not the exact look of your version. The real screens differ a little between releases.
+
+![Host, Configure, Storage Devices: A device must be visible here before you can build a VMFS datastore on it.](../assets/img/set04-01-storage-devices.svg)
+
+*Host, Configure, Storage Devices. A device must be visible here before you can build a VMFS datastore on it.*
+
+![New Datastore: type: VMFS for local and block devices, NFS for file shares.](../assets/img/set04-02-new-datastore-type.svg)
+
+*New Datastore: type. VMFS for local and block devices, NFS for file shares.*
+
+![New Datastore: NFS share details: Check the export allows the host IP, and the folder path matches the server.](../assets/img/set04-03-nfs-details.svg)
+
+*New Datastore: NFS share details. Check the export allows the host IP, and the folder path matches the server.*
+
+![Datastore summary: Watch Free. Keep at least 20 percent free for snapshots and growth.](../assets/img/set04-04-datastore-summary.svg)
+
+*Datastore summary. Watch Free. Keep at least 20 percent free for snapshots and growth.*
+
+![Datastore file browser: Each VM has a folder. ISO files are often kept in their own folder.](../assets/img/set04-05-datastore-files.svg)
+
+*Datastore file browser. Each VM has a folder. ISO files are often kept in their own folder.*
+
 ## Official docs
 
 Search [Broadcom TechDocs](https://techdocs.broadcom.com) for "vSphere Storage".
+

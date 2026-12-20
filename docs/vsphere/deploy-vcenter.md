@@ -52,6 +52,43 @@ Add-VMHost -Name esx01.lab.local -Location (Get-Cluster -Name 'Lab-Cluster') -Us
 
 You will be asked for the password. Details in [PowerCLI inventory](../powercli/02-inventory.md).
 
+## What the screens look like
+
+These figures are schematic drawings made for this guide. They show the fields and values that matter, not the exact look of your version. The real screens differ a little between releases.
+
+![VCSA installer: start page: Run the installer from a laptop on the same network as the host.](../assets/img/set02-01-installer-menu.svg)
+
+*VCSA installer: start page. Run the installer from a laptop on the same network as the host.*
+
+![VCSA stage 1: deployment target: Stage 1 deploys the appliance VM onto this ESXi host.](../assets/img/set02-02-target-host.svg)
+
+*VCSA stage 1: deployment target. Stage 1 deploys the appliance VM onto this ESXi host.*
+
+![VCSA stage 1: deployment size: A lab uses Tiny. Check the exact sizes in the Broadcom sizing guide.](../assets/img/set02-03-deployment-size.svg)
+
+*VCSA stage 1: deployment size. A lab uses Tiny. Check the exact sizes in the Broadcom sizing guide.*
+
+![VCSA stage 1: network settings: Create the DNS A and PTR records for the FQDN before you run this step.](../assets/img/set02-04-network-settings.svg)
+
+*VCSA stage 1: network settings. Create the DNS A and PTR records for the FQDN before you run this step.*
+
+![VCSA stage 2: SSO configuration: Stage 2 configures the appliance. Keep the SSO domain name simple.](../assets/img/set02-05-stage2-sso.svg)
+
+*VCSA stage 2: SSO configuration. Stage 2 configures the appliance. Keep the SSO domain name simple.*
+
+![vSphere Client: sign in: Open https://vcsa01.lab.local/ in a browser.](../assets/img/set02-06-client-login.svg)
+
+*vSphere Client: sign in. Open https://vcsa01.lab.local/ in a browser.*
+
+![Add Host wizard: Use the FQDN so the host name stays valid if the IP changes.](../assets/img/set02-07-add-host.svg)
+
+*Add Host wizard. Use the FQDN so the host name stays valid if the IP changes.*
+
+![vSphere Client: Hosts and Clusters: Order: vCenter, datacenter, cluster, hosts. VMs live under the hosts.](../assets/img/set02-08-inventory-tree.svg)
+
+*vSphere Client: Hosts and Clusters. Order: vCenter, datacenter, cluster, hosts. VMs live under the hosts.*
+
 ## Official docs
 
 Search [Broadcom TechDocs](https://techdocs.broadcom.com) for "vCenter Server Installation and Setup" for your version, which lists sizing and requirements.
+

@@ -34,6 +34,39 @@ A running ESXi host with a fixed IP address, reachable from your PC.
 
 Deploy [vCenter](deploy-vcenter.md) or, with one host, continue to [networking](networking.md).
 
+## What the screens look like
+
+These figures are schematic drawings made for this guide. They show the fields and values that matter, not the exact look of your version. The real screens differ a little between releases.
+
+![ESXi installer: welcome: The installer starts from the ISO. Press Enter to continue.](../assets/img/set01-01-installer-welcome.svg)
+
+*ESXi installer: welcome. The installer starts from the ISO. Press Enter to continue.*
+
+![ESXi installer: select a disk: Pick the small boot disk. Keep data disks for datastores.](../assets/img/set01-02-select-disk.svg)
+
+*ESXi installer: select a disk. Pick the small boot disk. Keep data disks for datastores.*
+
+![ESXi installer: root password: Use a long unique password. Store it in a password manager.](../assets/img/set01-03-root-password.svg)
+
+*ESXi installer: root password. Use a long unique password. Store it in a password manager.*
+
+![ESXi Direct Console (DCUI): The host name and management IP appear at the bottom of the screen.](../assets/img/set01-04-dcui-main.svg)
+
+*ESXi Direct Console (DCUI). The host name and management IP appear at the bottom of the screen.*
+
+![DCUI: Configure Management Network: Set a static IP, DNS and host name here.](../assets/img/set01-05-dcui-network.svg)
+
+*DCUI: Configure Management Network. Set a static IP, DNS and host name here.*
+
+![ESXi Host Client: sign in: Open https://<host-ip>/ in a browser and sign in as root.](../assets/img/set01-06-host-client-login.svg)
+
+*ESXi Host Client: sign in. Open https://<host-ip>/ in a browser and sign in as root.*
+
+![ESXi Host Client: home: A healthy new host shows Normal state and one local datastore.](../assets/img/set01-07-host-client-home.svg)
+
+*ESXi Host Client: home. A healthy new host shows Normal state and one local datastore.*
+
 ## Official docs
 
 Search the vSphere documentation on [Broadcom TechDocs](https://techdocs.broadcom.com) for "Installing and Setting Up ESXi" for your version.
+

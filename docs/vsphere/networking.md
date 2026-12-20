@@ -58,6 +58,31 @@ More in [PowerCLI storage and network](../powercli/05-storage-network.md).
 - Only one uplink, so a cable pull cuts the host off. Add a second uplink where you can.
 - VMkernel traffic types sharing one network in production.
 
+## What the screens look like
+
+These figures are schematic drawings made for this guide. They show the fields and values that matter, not the exact look of your version. The real screens differ a little between releases.
+
+![Standard switch vSwitch0: Port groups connect to a switch. The switch connects to physical uplinks.](../assets/img/set03-01-virtual-switches.svg)
+
+*Standard switch vSwitch0. Port groups connect to a switch. The switch connects to physical uplinks.*
+
+![Add Networking: connection type: Port groups are for VMs. VMkernel adapters are for the host itself.](../assets/img/set03-02-add-networking-menu.svg)
+
+*Add Networking: connection type. Port groups are for VMs. VMkernel adapters are for the host itself.*
+
+![Add port group: properties: The VLAN ID must match the tag on the physical switch port.](../assets/img/set03-03-port-group-properties.svg)
+
+*Add port group: properties. The VLAN ID must match the tag on the physical switch port.*
+
+![Add VMkernel adapter: port properties: Tick vMotion on a dedicated VMkernel adapter with its own VLAN.](../assets/img/set03-04-vmkernel-vmotion.svg)
+
+*Add VMkernel adapter: port properties. Tick vMotion on a dedicated VMkernel adapter with its own VLAN.*
+
+![Host, Configure, Physical adapters: A Down link points to a cable, a port or a driver problem.](../assets/img/set03-05-physical-adapters.svg)
+
+*Host, Configure, Physical adapters. A Down link points to a cable, a port or a driver problem.*
+
 ## Official docs
 
 Search [Broadcom TechDocs](https://techdocs.broadcom.com) for "vSphere Networking" for your version.
+

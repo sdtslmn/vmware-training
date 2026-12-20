@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="vSphere Client: sign in" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="960" height="540" fill="#f4f6f8"/>
+<rect x="20" y="16" width="920" height="480" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="20" y="16" width="920" height="40" rx="8" fill="#0f766e"/><rect x="20" y="40" width="920" height="16" fill="#0f766e"/>
+<circle cx="44" cy="36" r="6" fill="#fff" opacity=".85"/><circle cx="64" cy="36" r="6" fill="#fff" opacity=".6"/><circle cx="84" cy="36" r="6" fill="#fff" opacity=".4"/>
+<text x="108" y="42" font-size="16" fill="#fff" font-weight="600">vSphere Client: sign in</text>
+<text x="50" y="96" font-size="22" fill="#1f2933" font-weight="600">vSphere Client</text><text x="50" y="150" font-size="13" fill="#64748b">User name</text><rect x="50" y="158" width="810" height="30" rx="4" fill="#fff" stroke="#d97706" stroke-width="3"/><text x="62" y="178" font-size="14" fill="#1f2933">administrator@vsphere.local</text><circle cx="882" cy="173" r="12" fill="#d97706"/><text x="882" y="178" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text><text x="50" y="212" font-size="13" fill="#64748b">Password</text><rect x="50" y="220" width="810" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1"/><text x="62" y="240" font-size="14" fill="#1f2933">••••••••••••</text><rect x="850" y="450" width="80" height="34" rx="4" fill="#0f766e" stroke="#0f766e"/><text x="890.0" y="472" font-size="14" text-anchor="middle" fill="#fff">Sign in</text>
+<text x="30" y="518" font-size="12" fill="#64748b">Open https://vcsa01.lab.local/ in a browser.</text>
+<text x="930" y="518" font-size="12" fill="#64748b" text-anchor="end">Schematic illustration, not a real screenshot</text>
+</svg>

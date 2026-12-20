@@ -44,6 +44,39 @@ See [VM lifecycle with PowerCLI](../powercli/03-vm-lifecycle.md).
 - The VM is powered on and shows an IP address.
 - The VMware Tools status is **Running** in the summary tab.
 
+## What the screens look like
+
+These figures are schematic drawings made for this guide. They show the fields and values that matter, not the exact look of your version. The real screens differ a little between releases.
+
+![New Virtual Machine: creation type: Start with a new VM. Templates come later.](../assets/img/set05-01-new-vm-start.svg)
+
+*New Virtual Machine: creation type. Start with a new VM. Templates come later.*
+
+![New VM: compute resource: With DRS on, choose the cluster and let DRS place the VM.](../assets/img/set05-02-compute-resource.svg)
+
+*New VM: compute resource. With DRS on, choose the cluster and let DRS place the VM.*
+
+![New VM: guest OS: Pick the closest match. It sets virtual hardware defaults.](../assets/img/set05-03-guest-os.svg)
+
+*New VM: guest OS. Pick the closest match. It sets virtual hardware defaults.*
+
+![New VM: customize hardware: Start small. You can add CPU and memory later.](../assets/img/set05-04-customize-hardware.svg)
+
+*New VM: customize hardware. Start small. You can add CPU and memory later.*
+
+![New VM: CD/DVD drive: Tick Connect at power on, or the VM will not boot from the ISO.](../assets/img/set05-05-cd-datastore-iso.svg)
+
+*New VM: CD/DVD drive. Tick Connect at power on, or the VM will not boot from the ISO.*
+
+![VM summary: web01: VMware Tools running means the guest reports its IP and can shut down cleanly.](../assets/img/set05-06-vm-summary.svg)
+
+*VM summary: web01. VMware Tools running means the guest reports its IP and can shut down cleanly.*
+
+![VM web console: guest OS install: The console shows the guest installer. Press Ctrl+Alt to release the mouse.](../assets/img/set05-07-vm-console.svg)
+
+*VM web console: guest OS install. The console shows the guest installer. Press Ctrl+Alt to release the mouse.*
+
 ## Official docs
 
 Search [Broadcom TechDocs](https://techdocs.broadcom.com) for "vSphere Virtual Machine Administration".
+
